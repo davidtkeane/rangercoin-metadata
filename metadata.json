@@ -1,0 +1,21 @@
+{
+  "name": "RangerCoin",
+  "symbol": "RGC",
+  "description": "Training token for RangerOS educational ecosystem. Learn, grow, give.",
+  "seller_fee_basis_points": 0,
+  "image": "https://raw.githubusercontent.com/davidtkeane/rangercoin-metadata/main/logo.png",
+  "attributes": [
+    {"trait_type": "Purpose", "value": "Training"},
+    {"trait_type": "Creator", "value": "David Keane"},
+    {"trait_type": "Philosophy", "value": "Giving over Taking"}
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/davidtkeane/rangercoin-metadata/main/logo.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
